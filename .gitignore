@@ -1,0 +1,6 @@
+__pycache__
+chroma_db
+deal_history.db
+venv
+.env
+__init__.py
