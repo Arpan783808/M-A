@@ -1,6 +1,5 @@
 __pycache__
-chroma_db
-deal_history.db
+*.db
+*.pkl
 venv
 .env
-__init__.py
